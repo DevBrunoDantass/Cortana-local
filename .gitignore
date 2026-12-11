@@ -1,0 +1,20 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Dados locais e arquivos gerados em execução
+memoria.json
+*.log
+
+# Arquivos do sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
